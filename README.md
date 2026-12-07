@@ -3661,6 +3661,7 @@ Evaluation datasets are a carefully curated and annotated set of data samples us
   - [SuperCLUE-RAG](https://github.com/CLUEbenchmark/SuperCLUE-RAG)
   - [SuperCLUE-Industry](https://github.com/CLUEbenchmark/SuperCLUE-Industry)
   - [SuperCLUE-Role](https://github.com/CLUEbenchmark/SuperCLUE-Role)
+- [SpecStream Data Catalog](https://specstream.ai/data) : 17M+ structured CSV datasets across 105+ families covering global companies, legal subprocessors, SEC filings, and patents with source URLs.
 
 - **[OpenLLM Leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard)**
 
